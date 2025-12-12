@@ -17,6 +17,23 @@ body {
 }
 
 
+
+.header-logo {
+    display: flex;
+    align-items: center;  
+    gap: 10px;             
+    margin-bottom: 20px;
+}
+
+
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;     
+    border-radius: 50%;    
+    border: 2px solid #30363d;
+}
+
 header h1 {
     margin-bottom: 20px;
     color: #e0e7f0;

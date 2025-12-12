@@ -51,7 +51,6 @@ function showTodos() {
     });
 }
 
-
 function removeTodo(i) {
     todos.splice(i, 1);
     showTodos();
@@ -62,7 +61,6 @@ clearBtn.onclick = () => {
     todos = [];
     showTodos();
 };
-
 
 filterBtn.onclick = () => {
     if (filterMode === "all") {

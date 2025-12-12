@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Dwi Adnyana</title>
+
+    <!-- Css External File -->
+    <link rel="stylesheet" href="css\style.css">
+</head>
+<body>
+    <!-- hedder konten -->
+    <header>
+        <h1>Todo List</h1>
+    </header>
+   
+
+    <!-- main konten -->
+    <main>
+        <section>
+            <!-- form-section -->
+            <form>
+                <!-- todo-input -->
+                <input type="text" id="todo-input" placeholder="Enter new todo">
+
+                <!-- date-input -->
+                <input type="date" id="todo-date"  placeholder="Enter due date">    
+            </form>
+            <!-- add-button -->
+            <button id="add-todo-btn">Add Todo</button>
+            
+        </section>
+
+        <section>
+            <!-- clear-all-todo -->
+            <button id="delete-completed-btn">Clear All Todo</button>
+
+            <!-- filter-section -->
+            <button id="filter-btn">Filter</button>
+        </section>
+
+        <section>
+            <header>
+                <h3>List of Todos</h3>
+            </header>
+            
+            <!-- todo-list -->
+            <ul id="todo-list">
+                <!-- List items will be dynamically added here -->
+            </ul>
+
+
+
+    </main>
+
+    <!-- footer konten -->
+    <footer>
+        <p>@ Created by Dwi Adnyana no copyright </p>
+    </footer>
+    
+
+    <!-- js external file -->
+    <script src="js\script.js"></script>
+</body>
+</html>
